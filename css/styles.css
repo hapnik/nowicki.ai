@@ -130,8 +130,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg
 
 /* TIMELINE */
 .timeline { list-style: none; border-left: 2px solid var(--border); padding-left: 2rem; }
-.timeline li { position: relative; padding-bottom: 2.5rem; }
-.timeline li::before {
+.timeline > li { position: relative; padding-bottom: 2.5rem; }
+.timeline > li::before {
   content: ""; position: absolute; left: calc(-2rem - 7px); top: .4rem;
   width: 12px; height: 12px; border-radius: 50%;
   background: var(--cyan); box-shadow: 0 0 12px var(--cyan);
@@ -178,3 +178,22 @@ footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border);
   * { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* EXPERIENCE DETAILS */
+.duties { list-style: none; margin-top: .25rem; }
+.duties li { color: var(--muted); font-size: .92rem; padding-left: 1.1rem; position: relative; }
+.duties li::before { content: "›"; position: absolute; left: 0; color: var(--cyan); }
+.timeline > li.edu::before { background: var(--violet); box-shadow: 0 0 12px var(--violet); }
+
+/* FACTS */
+.facts { list-style: none; display: flex; gap: 2rem; flex-wrap: wrap; margin-top: 2rem; color: var(--muted); font-size: .8rem; }
+.facts span { display: block; font-family: "Inter", sans-serif; font-size: 2rem; font-weight: 800; line-height: 1.1;
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.langs { margin-top: 1.25rem; font-size: .8rem; }
+
+/* CERTIFICATIONS */
+.certs { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1rem; }
+.cert { padding: 1.1rem 1.25rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--border);
+  transition: border-color .25s, transform .25s; }
+.cert:hover { border-color: var(--cyan); transform: translateY(-3px); }
+.cert h3 { font-size: .95rem; font-weight: 600; line-height: 1.35; }
