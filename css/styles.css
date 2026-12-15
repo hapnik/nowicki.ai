@@ -78,10 +78,9 @@ h1 { font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1.05; letter-spacing: -0.
   box-shadow: 0 0 60px rgba(162, 89, 255, .45);
 }
 .avatar {
-  width: clamp(200px, 26vw, 300px); aspect-ratio: 1; border-radius: 50%;
-  background: var(--bg-2) center/cover no-repeat;
-  display: grid; place-items: center;
-  font-size: 4rem; font-weight: 800; color: var(--text);
+  width: clamp(200px, 26vw, 300px); height: auto; aspect-ratio: 1; border-radius: 50%;
+  display: block; object-fit: cover; object-position: center 40%;
+  background: var(--bg-2);
   animation: spin 12s linear infinite reverse;
   border: 4px solid var(--bg);
 }
