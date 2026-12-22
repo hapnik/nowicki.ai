@@ -15,7 +15,7 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; scroll-padding-top: 96px; }
+html { scroll-behavior: smooth; }
 body {
   font-family: "Inter", system-ui, sans-serif;
   background:
@@ -88,6 +88,7 @@ h1 { font-size: clamp(2.8rem, 7vw, 5rem); line-height: 1.05; letter-spacing: -0.
 
 /* PILLARS */
 .pillars {
+  scroll-margin-top: 96px;
   display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem;
   padding: 1.5rem; border-radius: var(--radius);
   background: linear-gradient(135deg, rgba(40, 20, 110, .55), rgba(10, 30, 90, .55));
@@ -160,8 +161,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg
 footer { text-align: center; padding: 2rem; border-top: 1px solid var(--border); color: var(--muted); font-size: .8rem; }
 
 /* reveal on scroll */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
-.reveal.visible { opacity: 1; transform: none; }
+.reveal { opacity: 0; transition: opacity .7s ease; }
+.reveal.visible { opacity: 1; }
 
 /* RESPONSIVE */
 @media (max-width: 860px) {
